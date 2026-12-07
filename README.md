@@ -1,4 +1,4 @@
-# Python concurrency benchmarks
+# Python Concurrency Benchmarks
 
 [![CI](https://github.com/maryam843/python-concurrency-benchmarks/actions/workflows/ci.yml/badge.svg)](https://github.com/maryam843/python-concurrency-benchmarks/actions/workflows/ci.yml)
 
